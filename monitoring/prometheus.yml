@@ -1,0 +1,17 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: "prometheus"
+    static_configs:
+      - targets: ["localhost:9090"]
+
+  - job_name: "credit-risk-tf-serving"
+    metrics_path: "/monitoring/prometheus/metrics"
+    scheme: https
+    static_configs:
+      - targets: ["<RAILWAY_APP_DOMAIN>"]
+        labels:
+          service: "credit-risk-model"
+          environment: "production-railway"

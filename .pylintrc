@@ -1,0 +1,6 @@
+[TYPECHECK]
+# TensorFlow lazy exports and generated protobuf descriptors are resolved dynamically at runtime
+ignored-modules=tensorflow,tfx.proto
+
+[FORMAT]
+max-line-length=100

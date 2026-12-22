@@ -1,0 +1,11 @@
+.venv
+.git
+__pycache__
+*.pyc
+anwarfaishal86-pipeline
+raw_data
+data
+assets
+*.ipynb
+*.png
+*.zip

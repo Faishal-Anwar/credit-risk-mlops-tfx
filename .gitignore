@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.zip
+anwarfaishal86-pipeline/
+raw_data/
