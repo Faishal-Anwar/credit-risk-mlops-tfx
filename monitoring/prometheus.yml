@@ -1,6 +1,6 @@
 global:
-  scrape_interval: 15s
-  evaluation_interval: 15s
+  scrape_interval: 5s
+  evaluation_interval: 5s
 
 scrape_configs:
   - job_name: "prometheus"
@@ -11,7 +11,7 @@ scrape_configs:
     metrics_path: "/monitoring/prometheus/metrics"
     scheme: https
     static_configs:
-      - targets: ["<RAILWAY_APP_DOMAIN>"]
+      - targets: ["credit-risk-mlops-tfx.onrender.com"]
         labels:
           service: "credit-risk-model"
-          environment: "production-railway"
+          environment: "production-render"
